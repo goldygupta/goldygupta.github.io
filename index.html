@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goldy Gupta</title>
+<meta name="claude:search" content="A simple personal website for a .NET, Azure and ITIL delivery professional moving into AI. A round photo sits beside a large serif name, followed by a short first-person intro, a row of profile links and sections on four AI agents, skills and background. Off-white page with serif text, like a minimal GitHub Pages personal homepage.">
+<meta name="description" content="Goldy Gupta: .NET delivery, Azure integration and ITIL operations, now building practical AI agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fcfaf7,#16140f);--ink:light-dark(#1b1a17,#ece8e1);--soft:light-dark(#5d5a54,#a9a49b);--link:light-dark(#1f3fbf,#8fa8ff);--line:light-dark(#e6e1d8,#2d2a24);--disc:light-dark(#e7eef9,#22304a);--discink:light-dark(#2a3f66,#c6d6f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.7 "Source Serif 4",Georgia,"Times New Roman",serif;overflow-x:clip}
+.page{max-width:780px;margin:0 auto;padding:0 max(20px,4vw) 64px}
+nav{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px 24px;padding:40px 0 56px;font:500 17px/1 Inter,system-ui,sans-serif}
+nav a{color:var(--soft);text-decoration:none;padding:12px 0}
+nav a:first-child{color:var(--ink)}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.who{display:flex;align-items:center;flex-wrap:wrap;gap:20px 26px;margin-bottom:22px}
+.photo{width:112px;height:112px;border-radius:50%;flex:none;background:var(--disc);color:var(--discink);display:grid;place-items:center;font-size:40px;font-weight:600;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(40px,7vw,58px);font-weight:600;line-height:1.05;margin:0}
+.tag{font:500 clamp(17px,2.2vw,20px)/1.45 Inter,system-ui,sans-serif;margin:0 0 22px}
+p{margin:0 0 20px}
+.links{display:flex;flex-wrap:wrap;gap:6px 0;font:500 17px/1.6 Inter,system-ui,sans-serif;margin:8px 0 8px}
+.links>*+*::before{content:"|";color:var(--soft);padding:0 14px;display:inline-block;text-decoration:none}
+.links .off{color:var(--soft)}
+h2{font-size:clamp(26px,4vw,32px);font-weight:600;line-height:1.1;margin:64px 0 20px}
+.item{border-top:1px solid var(--line);padding:22px 0}
+.item h3{font-size:22px;font-weight:600;line-height:1.2;margin:0 0 6px}
+.item p{margin:0 0 8px;font-size:18px}
+.meta{font:500 15px/1.5 Inter,system-ui,sans-serif;color:var(--soft)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 32px}
+.skills div{border-top:1px solid var(--line);padding:16px 0}
+.skills b{display:block;font-weight:600}
+.skills span{color:var(--soft);font-size:17px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;font:500 14px/1.5 Inter,system-ui,sans-serif;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="page">
+<nav aria-label="Sections"><a href="#agents">Agents</a><a href="#skills">Skills</a><a href="#about">About</a></nav>
+
+<header>
+  <div class="who">
+    <div class="photo" aria-label="Photo placeholder">GG</div>
+    <h1>Goldy Gupta</h1>
+  </div>
+  <p class="tag">.NET Delivery | Azure Integration | ITIL Operations | AI Agents</p>
+  <p>I'm a technology delivery professional with 15+ years in .NET application delivery, Azure integration and ITIL-based operations.</p>
+  <p>These days I'm bringing that experience into AI and generative AI, building small, practical agents that make operations and engineering work easier.</p>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/goldy-gupta19" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/goldygupta" rel="noopener">GitHub</a>
+    <span class="off">Hugging Face (coming soon)</span>
+  </div>
+</header>
+
+<section id="agents">
+  <h2>Agents</h2>
+  <p>Each agent runs a rule-based pass first, so it gives a useful answer with no model at all. It then masks obvious secrets and email addresses before sending the text to an open model for a fuller write-up.</p>
+  <div id="list"></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><b>Development</b><span>C#, .NET Framework, .NET 8, ASP.NET</span></div>
+    <div><b>Cloud</b><span>Microsoft Azure: integration, app services, monitoring</span></div>
+    <div><b>Operations</b><span>ITIL, incident and change management, service delivery</span></div>
+    <div><b>AI</b><span>Azure AI services, large language models, prompt design, AI agents</span></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>My background is in delivering and running .NET applications on Microsoft Azure, with ITIL processes for incidents and changes. The agents above come straight from that work: triaging tickets, reading Azure errors, planning .NET upgrades and writing change notes.</p>
+  <p>The best way to reach me is on <a href="https://www.linkedin.com/in/goldy-gupta19" rel="noopener">LinkedIn</a>.</p>
+</section>
+
+<footer>Goldy Gupta</footer>
+</div>
+
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // Add each agent's Hugging Face link to "url" once it is live.
+  const agents = [
+    {n:'Incident Triage Agent', d:'Paste a support ticket and get an ITIL priority from P1 to P4, worked out from impact and urgency, plus a category, the next runbook step and questions to ask the reporter.', url:''},
+    {n:'Azure Log Explainer', d:'Paste an Azure error or log excerpt and get the likely cause and a fix to try first. It knows common Entra ID (AADSTS), RBAC, Azure SQL, Storage, Key Vault, Service Bus, App Service and Functions errors.', url:''},
+    {n:'.NET Upgrade Helper', d:'Paste C# code or a project file from a .NET Framework 4.x app and see what breaks on .NET 8 (System.Web, WCF hosting, AppDomains, BinaryFormatter, packages.config and more), with the usual replacement and a migration order.', url:''},
+    {n:'Change Note Writer', d:'Turns commit messages into a release note for customers, a changelog for engineers, or an ITIL change record with impact, risk and rollback.', url:''}
+  ];
+  document.getElementById('list').innerHTML = agents.map(a => `<div class="item"><h3>${a.url ? `<a href="${esc(a.url)}" rel="noopener">${esc(a.n)}</a>` : esc(a.n)}</h3><p>${esc(a.d)}</p><div class="meta">Python · Gradio · Hugging Face Inference API · ${a.url ? 'Live demo' : 'Demo coming soon'}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
