@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goldy Gupta</title>
-<meta name="claude:search" content="A simple personal website for a .NET, Azure and ITIL delivery professional moving into AI. A round photo sits beside a large serif name, followed by a short first-person intro, a row of profile links and sections on four AI agents, skills and background. Off-white page with serif text, like a minimal GitHub Pages personal homepage.">
+<meta name="claude:search" content="A simple personal website for a .NET, Azure and ITIL delivery professional moving into AI. A round photo sits beside a large serif name, followed by a short first-person intro, a row of profile links and sections on eight AI agents, skills and background. Off-white page with serif text, like a minimal GitHub Pages personal homepage.">
 <meta name="description" content="Goldy Gupta: .NET delivery, Azure integration and ITIL operations, now building practical AI agents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,13 +58,13 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;font:50
   <div class="links">
     <a href="https://www.linkedin.com/in/goldy-gupta19" rel="noopener">LinkedIn</a>
     <a href="https://github.com/goldygupta" rel="noopener">GitHub</a>
-    <span class="off">Hugging Face (coming soon)</span>
+    <a href="https://huggingface.co/goldy-dev" rel="noopener">Hugging Face</a>
   </div>
 </header>
 
 <section id="agents">
   <h2>Agents</h2>
-  <p>Each agent runs a rule-based pass first, so it gives a useful answer with no model at all. It then masks obvious secrets and email addresses before sending the text to an open model for a fuller write-up.</p>
+  <p>Each agent runs entirely in your browser with rule-based checks, so nothing you paste is sent to a server. Try them on Hugging Face with sample or sanitised data.</p>
   <div id="list"></div>
 </section>
 
@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;font:50
 
 <section id="about">
   <h2>About</h2>
-  <p>My background is in delivering and running .NET applications on Microsoft Azure, with ITIL processes for incidents and changes. The agents above come straight from that work: triaging tickets, reading Azure errors, planning .NET upgrades and writing change notes.</p>
+  <p>My background is in delivering and running .NET applications on Microsoft Azure, with ITIL processes for incidents and changes. The agents above come straight from that work: triaging tickets, reading Azure errors, planning .NET upgrades, writing change notes and RCAs, reviewing pull requests, finding cloud cost waste and planning safe fixes.</p>
   <p>The best way to reach me is on <a href="https://www.linkedin.com/in/goldy-gupta19" rel="noopener">LinkedIn</a>.</p>
 </section>
 
@@ -90,14 +90,17 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding-top:20px;font:50
 <script>
 {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  // Add each agent's Hugging Face link to "url" once it is live.
   const agents = [
-    {n:'Incident Triage Agent', d:'Paste a support ticket and get an ITIL priority from P1 to P4, worked out from impact and urgency, plus a category, the next runbook step and questions to ask the reporter.', url:''},
-    {n:'Azure Log Explainer', d:'Paste an Azure error or log excerpt and get the likely cause and a fix to try first. It knows common Entra ID (AADSTS), RBAC, Azure SQL, Storage, Key Vault, Service Bus, App Service and Functions errors.', url:''},
-    {n:'.NET Upgrade Helper', d:'Paste C# code or a project file from a .NET Framework 4.x app and see what breaks on .NET 8 (System.Web, WCF hosting, AppDomains, BinaryFormatter, packages.config and more), with the usual replacement and a migration order.', url:''},
-    {n:'Change Note Writer', d:'Turns commit messages into a release note for customers, a changelog for engineers, or an ITIL change record with impact, risk and rollback.', url:''}
+    {n:'Incident Triage Agent', d:'Paste a support ticket and get an ITIL priority from P1 to P4, worked out from impact and urgency, plus a category and the next runbook step.', url:'https://huggingface.co/spaces/goldy-dev/incident-triage-agent'},
+    {n:'Azure Log Explainer', d:'Paste an Azure error or log excerpt and get the likely cause and a fix to try first. It knows common Entra ID (AADSTS), RBAC, Azure SQL, Storage, Key Vault, Service Bus, App Service and Functions errors.', url:'https://huggingface.co/spaces/goldy-dev/azure-log-explainer'},
+    {n:'.NET Upgrade Helper', d:'Paste C# code or a project file from a .NET Framework 4.x app and see what breaks on .NET 10 (System.Web, WCF hosting, AppDomains, BinaryFormatter, packages.config and more), with line numbers and the usual replacement, sorted by severity.', url:'https://huggingface.co/spaces/goldy-dev/dotnet-upgrade-helper'},
+    {n:'Change Note Writer', d:'Paste commit messages and get a clean release note grouped into breaking changes, features, fixes, performance and docs. Conventional Commits are grouped automatically, and plain messages work too.', url:'https://huggingface.co/spaces/goldy-dev/change-note-writer'},
+    {n:'Azure FinOps Agent', d:'Reads an Azure Cost Management CSV export, finds unusual spending for each service, names the resource that drove it, and ranks idle resources by estimated monthly saving.', url:'https://huggingface.co/spaces/goldy-dev/azure-finops-agent'},
+    {n:'.NET and Azure PR Reviewer', d:'Reviews a pull request diff for hardcoded secrets, SQL injection, blocking async calls, EF Core N+1 queries, unsupported .NET versions, and overly open Bicep or Terraform.', url:'https://huggingface.co/spaces/goldy-dev/dotnet-azure-pr-reviewer'},
+    {n:'Incident RCA Agent', d:'Reads a Teams or Slack transcript, a ticket timeline and log lines, then drafts a blameless post-incident review with key times, impact, stated cause, timeline and action items.', url:'https://huggingface.co/spaces/goldy-dev/incident-rca-agent'},
+    {n:'Runbook SRE Agent', d:'Takes an Azure Monitor alert, checks recent deployments and metrics, and proposes one remediation with pre-checks, a rollback and a finish condition. A named person approves it before a dry run, and it never runs a command itself.', url:'https://huggingface.co/spaces/goldy-dev/runbook-sre-agent'}
   ];
-  document.getElementById('list').innerHTML = agents.map(a => `<div class="item"><h3>${a.url ? `<a href="${esc(a.url)}" rel="noopener">${esc(a.n)}</a>` : esc(a.n)}</h3><p>${esc(a.d)}</p><div class="meta">Python · Gradio · Hugging Face Inference API · ${a.url ? 'Live demo' : 'Demo coming soon'}</div></div>`).join('');
+  document.getElementById('list').innerHTML = agents.map(a => `<div class="item"><h3>${a.url ? `<a href="${esc(a.url)}" rel="noopener">${esc(a.n)}</a>` : esc(a.n)}</h3><p>${esc(a.d)}</p><div class="meta">Python in the browser · Hugging Face Spaces · ${a.url ? 'Try it live' : 'Demo coming soon'}</div></div>`).join('');
 }
 </script>
 </body>
